@@ -1,0 +1,68 @@
+RGMCET COLLEGE PROFILE - Rajeev Gandhi Memorial College of Engineering and Technology, Nandyal
+
+Compiled October 2026 from the official college website (rgmcet.edu.in): Home, About Us, Governing Body, Department of CSE (AI & ML) and CSE (AI & ML) Faculty pages.
+
+
+ABOUT THE COLLEGE (RGMCET)
+Question: What is RGMCET? Where is RGM college?
+RGMCET stands for Rajeev Gandhi Memorial College of Engineering and Technology. It is an autonomous engineering college at Nerawada X Roads, Nandyal, Andhra Pradesh 518501, on National Highway 40 (old NH-18). RGMCET was established in 1995 and inaugurated on 9 March 1996 by the late Sri P.V. Narasimha Rao and Sri N. Chandrababu Naidu. It first functioned on the campus of The Nandyal Public School. RGMCET is approved by AICTE, New Delhi, is affiliated to JNTUA (Jawaharlal Nehru Technological University Anantapur), Ananthapuramu, and received autonomous status from UGC in 2010. The home page describes a 32.04 acre campus.
+
+RGMCET MOTTO, VISION AND MISSION
+Question: What is the motto or vision of RGMCET?
+The founder and Chairman of RGMCET started the institution with the motto "Education for Peace". The RGMCET vision is to develop this rural based engineering college into an institute of technical education with global standards, and to provide value based education with the goal of "Education for peace and progress". The RGMCET mission is to build a world class undergraduate programme with strong theory and modern skills, establish postgraduate programmes and nurture research, develop industry linkages and entrepreneurship, offer demand driven courses, and inculcate human values.
+
+RGMCET ACCREDITATIONS, RANKINGS AND RECOGNITIONS
+Question: What is the NAAC grade of RGMCET? What are the rankings of RGM college?
+RGMCET is accredited by NAAC with an A+ grade, with a CGPA of 3.54 out of 4. All eligible undergraduate programmes of RGMCET have been accredited by NBA four times, most recently in the Tier-I category. In NIRF 2025 RGMCET is ranked in the 201 to 300 band in the Engineering category. In the Times Engineering Survey 2026 RGMCET is ranked 83rd among the top 125 private engineering institutes in India and 84th among the top 175 engineering institutes in India. RGMCET is a UGC College with Potential for Excellence (2016), ISO 9001-2008 certified, a SIEMENS Technical Skill Development Institute (2016), accredited by TCS for placements and training, has a Deen Dayal Upadhyaya KAUSHAL Kendra and two Chief Minister's Skill Centers (2018), and its Jawahar Knowledge Center was named the best JKC center twice by the Government of Andhra Pradesh.
+
+RGMCET CHAIRMAN - DR. M. SANTHI RAMUDU
+Question: Who is the chairman of RGMCET? Who founded RGM college?
+The Chairman of RGMCET and of the RGM Group is Vidyarathna Dr. M. Santhi Ramudu (also written Dr. M. Santhiramudu). He is the founder of the institution and started RGMCET with the motto "Education for Peace". He is also the Chairman of the RGMCET Governing Body.
+
+RGMCET MANAGING DIRECTOR - M. SIVA RAM
+Question: Who is the managing director of RGMCET?
+The Managing Director of RGMCET is Er. M. Siva Ram. He is described as a young, result driven leader who oversees the day to day running of the institution and mentors the institutional clubs, sports and cultural activities. He is also a member of the RGMCET Governing Body.
+
+RGMCET PRINCIPAL - DR. T. JAYACHANDRA PRASAD
+Question: Who is the principal of RGMCET?
+The Principal of RGMCET is Dr. T. Jayachandra Prasad. He is also the Member Secretary of the RGMCET Governing Body.
+
+RGMCET DEAN ADMINISTRATION AND DIRECTOR OF PLACEMENTS - DR. D.V. ASHOK KUMAR
+Question: Who is the dean of RGMCET? Who is the placement director?
+The Dean of Administration and Director of Placements at RGMCET is Dr. D.V. Ashok Kumar. He is also a member of the RGMCET Governing Body as Director Administration.
+
+RGMCET GOVERNING BODY
+Question: Who are the members of the RGMCET governing body?
+The RGMCET Governing Body is chaired by Dr. M. Santhiramudu (Chairman). Management members are Dr. M. Madhavi Latha, Er. M. Siva Ram, Er. M. Raghu Ram and Smt. M. Ramanamma. The JNTU Anantapur University nominee is Prof. H. Sudarsana Rao, Professor of Civil Engineering and Vice-Chancellor in charge of JNT University Anantapur. The State Government nominee is Prof. P.R. Bhanu Murthy, Professor of Civil Engineering, JNT University Anantapur. Dr. K. Lakshmi Narayana, IAS is the management nominee, Mr. R. Jitender Singh is the industrialist member and Dr. M.V. Subramanyam is the educationalist member. Dr. D.V. Ashok Kumar (Director Administration) is a member, Dr. K. Thirupathi Reddy and Dr. K. Subba Reddy are the teacher members, and the Principal Dr. T. Jayachandra Prasad is the Member Secretary.
+
+RGMCET DEPARTMENTS AND PROGRAMMES
+Question: What courses and departments are there in RGMCET?
+RGMCET offers B.Tech programmes in Civil Engineering, Electrical and Electronics Engineering, Mechanical Engineering, Electronics and Communication Engineering, Computer Science and Engineering, CSE (Data Science), CSE and Business Systems, CSE (Artificial Intelligence and Machine Learning) and CSE (Cyber Security). It also offers Master of Computer Applications (MCA), Management Studies (MBA), full time Ph.D. programmes, and has departments of Mathematics, Physics, Chemistry and English. The Computer Science and Engineering department was established in 1995 with an intake of 40 and is a JNTUA research centre for full time doctoral programmes.
+
+RGMCET PLACEMENTS
+Question: How many students got placed at RGMCET?
+According to the RGMCET website, 597 students were placed in 2025-26 and 471 students were placed in 2024-25. Dr. D.V. Ashok Kumar is the Director of Placements.
+
+CSE (AI & ML) DEPARTMENT AT RGMCET
+Question: Tell me about the AI and ML department. When did CSE AIML start?
+The Department of Computer Science and Engineering (Artificial Intelligence and Machine Learning), called CSE (AI & ML) or CSE AIML, at RGMCET introduced its B.Tech programme in the academic year 2022-2023. It is a 4 year, 8 semester programme of 160 credits, and the department page lists a sanctioned intake of 60 students. The department vision is to develop competent AI and ML professionals who contribute globally to industry and society. Its mission is to build state of the art academic and infrastructure facilities, collaborate with industry and research labs through project based learning and internships, and give students interdisciplinary skills to build intelligent systems for careers in the global market. Graduates should be able to design and deploy intelligent systems and machine learning models for healthcare, finance and IoT, apply computer vision, NLP and reinforcement learning, build intelligent robotic systems using ROS (Robot Operating System), and build ethical, fair and transparent AI systems.
+
+CSE (AI & ML) HEAD OF THE DEPARTMENT - DR. G. KISHOR KUMAR
+Question: Who is the HOD of CSE AIML? Who is the head of the AI and ML department?
+The Head of the Department (HOD) of CSE (AI & ML) at RGMCET is Dr. G. Kishor Kumar, Professor and HOD, with M.Tech and Ph.D qualifications.
+
+CSE (AI & ML) FACULTY AT RGMCET - COUNT AND PH.D HOLDERS
+Question: How many faculty are in the CSE AIML department? Who are the teachers?
+The CSE (AI & ML) department at RGMCET has 21 faculty members in total: 1 Professor and HOD and 20 Assistant Professors. 5 of them hold a Ph.D: Dr. G. Kishor Kumar (Professor and HOD), Dr. J. Avinash, Dr. G. Chandana Swathi, Dr. Chakrapani and Dr. CH. Srilakshmi Prasanna (all Assistant Professors with M.Tech and Ph.D). Mr. S. Sunil Kumar (M.Tech) is pursuing a Ph.D.
+
+CSE (AI & ML) FACULTY AT RGMCET - ASSISTANT PROFESSORS WITH M.TECH
+Question: Who are the other faculty of the CSE AIML department?
+Besides the 5 Ph.D holders, the CSE (AI & ML) department at RGMCET (21 faculty in total) has these Assistant Professors with M.Tech: Mrs. C. Leelavathi, Mr. P. Sreekanth Reddy, Ms. D. Saraswathi, Mr. S. Kalim Peerulla Basha, Ms. E. Naveena, Mr. S. Sunil Kumar (pursuing Ph.D), Mr. N. Bhuvaneswar, Mr. V. Phanishwara Hara Gopal, Mr. P. Arun Babu, Mrs. P. Priyanka, Mrs. B.V.S.N. Lakshmi, Mr. N. Bala Kishore, Mrs. K. Jabeen, Mr. V. Raghavendra, Ms. P. Supriya and Mr. G. Tharun Kumar Royal.
+
+HOW TO CONTACT RGMCET AND THE CSE (AI & ML) DEPARTMENT
+Question: How can I contact the college, the principal, the HOD or the AIML department?
+Official contacts listed on the RGMCET website: the CSE (AI & ML) department email is hcseaiml@rgmcet.edu.in, which reaches the department and its HOD Dr. G. Kishor Kumar. The college address is Rajeev Gandhi Memorial College of Engineering and Technology, Nerawada X Roads, Nandyal, Andhra Pradesh 518501. The principal's office and the management can be contacted through the college at this address or through the Contact page of the official website, rgmcet.edu.in. Personal phone numbers of faculty and management are not shared by this assistant.
+
+CSE (AI & ML) RECENT EVENTS AND ACTIVITIES 2026
+Question: What events did the AIML department conduct?
+Recent CSE (AI & ML) department events at RGMCET in 2026 include: a guest lecture "From AI to Quantum AI: The Future of Intelligent Computing" (7 October 2026); a technical talk "GPT-6: The Next Frontier in Generative Artificial Intelligence" (6 October 2026); a workshop on AI and ROS2 for industry innovation (9 to 11 September 2026); a Faculty Development Programme on AI tools and applications (7 to 8 September 2026); a workshop on the foundations of agentic AI (28 to 29 August 2026); two workshops on self driving robots with Duckietown (August 2026); a certification course on Physical AI using ROS2 (from 5 August 2026); an Applied Deep Learning for Computer Vision workshop (April 2026); a guest lecture on secure RAG and voice pipelines with the IEEE Computational Intelligence Society (April 2026); a Power BI workshop (April 2026); employability skills, DevOps and cloud, and robotics events (February to March 2026); and a two day UiPath workshop (January 2026).
